@@ -1,0 +1,83 @@
+baseURL: https://lucasacchiricciardi.github.io/opencode-notes/
+languageCode: en-us
+title: OpenCode Documentation
+theme: PaperMod
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+enableEmoji: true
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+params:
+  env: production
+  title: OpenCode Documentation
+  description: "Official documentation for OpenCode - AI pair programmer"
+  author: "OpenCode Team"
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  defaultTheme: auto  # dark, light, auto
+  disableThemeToggle: false
+  
+  homeInfoParams:
+    Title: "OpenCode Documentation"
+    Content: "Official documentation for OpenCode - AI pair programmer for software engineering tasks"
+  
+  socialIcons:
+    - name: github
+      url: "https://github.com/lucasacchiricciardi/opencode-notes"
+    - name: discord
+      url: "https://opencode.ai/discord"
+
+menu:
+  main:
+    - identifier: installation
+      name: Installation
+      url: /installation/
+      weight: 10
+    - identifier: usage
+      name: Usage
+      url: /usage/
+      weight: 20
+    - identifier: configuration
+      name: Configuration
+      url: /configuration/
+      weight: 30
+    - identifier: troubleshooting
+      name: Troubleshooting
+      url: /troubleshooting/
+      weight: 40
+    - identifier: reference
+      name: Reference
+      url: /reference/
+      weight: 50
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON  # Required for search
+
+# Enable HTML output for all sections
+section:
+  installation:
+    outputs: [HTML]
+  usage:
+    outputs: [HTML]
+  configuration:
+    outputs: [HTML]
+  troubleshooting:
+    outputs: [HTML]
+  reference:
+    outputs: [HTML]
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true  # Allow HTML in markdown if needed
